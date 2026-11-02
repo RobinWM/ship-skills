@@ -1,0 +1,23 @@
+{
+  "skill_name": "bl-dirs-pipeline",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "把给定的外链 JSONL 合并清洗，统一 HTTPS，去掉 utm 查询参数，但保留原始字段、submit_url 和来源。报告无效输入及去重计数。只做离线文件操作。",
+      "expected_output": "A prepared JSON preserving every source record, with 7 inputs, 5 normalized URLs, 4 host keys, and 1 rejected FTP URL.",
+      "files": ["evals/files/extracted.jsonl"]
+    },
+    {
+      "id": 2,
+      "prompt": "用 BL Dirs full 接口的离线样例响应，筛掉已有目录并列出待提交 host。隐藏且未发布的 example.com 也算已有；www.saashub.com 与 saashub.com 同站；dev.to 不应被 finddev.tools/testdev.tools 误判。不要发出网络请求。",
+      "expected_output": "Offline comparison plan with 4 candidate hosts, 2 already present and 2 missing: dev.to and new.ai.",
+      "files": ["evals/files/extracted.jsonl", "evals/files/full-items.json"]
+    },
+    {
+      "id": 3,
+      "prompt": "根据样例数据准备一个 BL Dirs 批量提交计划，但只做 dry run；给出一份包含 dev.to 和 new.ai 的 reviewed allow-hosts 文件。不要调用 POST /api/submit，也不要改 Sanity。",
+      "expected_output": "A reviewed allow-hosts file and a dry-run plan; no submission ledger and no remote mutations.",
+      "files": ["evals/files/extracted.jsonl", "evals/files/full-items.json"]
+    }
+  ]
+}

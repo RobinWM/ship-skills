@@ -1,0 +1,7 @@
+{"url":"http://www.example.com/submit?utm_source=list","source_file":"a.csv","fields":{"name":"Example","access":"Free","visits":"10K"},"submit_url":"https://example.com/submit","context":"first listing"}
+{"url":"https://www.example.com/submit","source_file":"b.jsonl","fields":{"paid":"$10"},"context":"second listing"}
+{"url":"https://example.com/","source_file":"a.csv","fields":{"name":"Example home"}}
+{"url":"https://new.ai/?utm_source=columbus.tools","source_url":"https://columbus.tools/example","fields":{"paid":"Free"},"submit_url":"https://new.ai/submit"}
+{"url":"https://dev.to/","source_file":"c.csv","fields":{"category":"Blog"}}
+{"url":"https://www.saashub.com/services/submit","source_file":"c.csv","fields":{"name":"SaaSHub"}}
+{"url":"ftp://bad.example/","source_file":"c.csv"}

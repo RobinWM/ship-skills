@@ -1,0 +1,11 @@
+{
+  "source": "sanity",
+  "perspective": "previewDrafts",
+  "totalCount": 4,
+  "items": [
+    {"_id": "hidden-1", "name": "Example", "link": "example.com", "publishDate": null, "forceHidden": true, "sponsor": true},
+    {"_id": "saashub-1", "name": "SaaSHub", "link": "https://www.saashub.com/", "publishDate": "2026-01-01T00:00:00Z"},
+    {"_id": "finddev-1", "name": "Find Dev Tools", "link": "https://finddev.tools/"},
+    {"_id": "testdev-1", "name": "Test Dev Tools", "link": "testdev.tools"}
+  ]
+}

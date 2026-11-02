@@ -48,6 +48,12 @@ Includes:
 - version check and self-update guidance
 - examples for success / auth failure / subscription failure
 
+### bl-dirs-pipeline
+
+Clean and merge extracted directory links, compare them with the complete BL Dirs catalog, then submit missing hosts directly through the API and verify the receipts. The upstream scraping stage is reserved for a later update.
+
+Location: `skills/bl-dirs-pipeline`
+
 ## Claude Code Marketplace
 
 This repo now includes `.claude-plugin/marketplace.json` for marketplace-style installation.
@@ -61,6 +67,7 @@ Target usage:
 Plugin exposed:
 
 - `ship-skills` → `./skills/dirs-submit`
+- `ship-skills` → `./skills/bl-dirs-pipeline`
 
 ## Release
 

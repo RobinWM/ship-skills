@@ -16,7 +16,8 @@
       "strict": true,
       "skills": [
         "./skills/dirs-submit",
-        "./skills/domain-handler"
+        "./skills/domain-handler",
+        "./skills/bl-dirs-pipeline"
       ]
     }
   ]
